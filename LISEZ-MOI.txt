@@ -1,0 +1,23 @@
+ARMURERIE LOCKWOOD — SITE DE COMPTABILITÉ
+
+CONTENU
+- index.html : application complète
+- logo-lockwood.png : logo fourni
+
+UTILISATION
+1. Décompresser le ZIP.
+2. Ouvrir index.html dans un navigateur moderne.
+3. Les données sont sauvegardées dans le navigateur de cet appareil.
+
+FONCTIONS
+- Tableau de bord et activité récente
+- Registre des ventes avec retrait automatique du stock si un article de l'inventaire est sélectionné
+- Inventaire, quantités, coûts et prix de vente
+- Dépenses catégorisées
+- Bilan par période et répartition des dépenses
+- Recherche et filtres
+- Export CSV et sauvegarde/restauration JSON
+- Interface adaptée au téléphone et à l'ordinateur
+
+IMPORTANT — GRATUITÉ ET CONFIDENTIALITÉ
+Cette version est entièrement utilisable sans abonnement ni compte externe. Elle fonctionne en local : les données ne sont pas synchronisées entre appareils et il n'y a pas de véritable authentification propriétaire. Un hébergement statique gratuit ne rend pas les données privées à lui seul. Pour publier une version en ligne réellement privée avec connexion et synchronisation, il faut configurer un service d'authentification et une base de données (offres gratuites possibles, soumises à leurs limites et conditions). Ne supprime pas tes sauvegardes.
