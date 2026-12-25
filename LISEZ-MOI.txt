@@ -1,0 +1,20 @@
+ARMURERIE LOCKWOOD — REGISTRE DE GESTION
+
+Contenu :
+- index.html : application web
+- logo-lockwood.png : logo de l'armurerie
+
+Installation / publication :
+Décompresse l'archive et envoie index.html et logo-lockwood.png à la racine de ton dépôt GitHub Pages.
+
+Fonctionnalités :
+- Tableau de bord, ventes, inventaire, dépenses et bilan financier.
+- Calcul d'impôt progressif par tranches : 5 %, 10 %, 25 %, 35 % et 50 %.
+- Choix entre bénéfice réel et chiffre d'affaires, avec période depuis le début, mois ou année.
+- Taux des tranches personnalisables et restaurables aux valeurs d'origine.
+- Remise à zéro des registres en conservant l'historique des ventes.
+- Export CSV et sauvegarde/restauration JSON.
+
+IMPORTANT : les données sont stockées dans le navigateur (localStorage) de l'appareil utilisé. Elles ne sont pas synchronisées entre appareils et ne sont pas protégées par une authentification. Fais régulièrement une sauvegarde JSON.
+
+Le calcul d'impôt est destiné au roleplay et ne constitue pas un calcul fiscal officiel.
